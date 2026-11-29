@@ -23,3 +23,8 @@ People can protect themselves by checking suspicious messages, avoiding unknown 
 >Being cautious with unexpected messages can prevent many social engineering attacks.
 
 Social engineering connects to [[password-security]] because attackers often try to steal login credentials. It also relates to [[malware]], since phishing messages can contain infected attachments or harmful links. Understanding [[ethical-hacking]] helps security professionals identify weaknesses in an organization's defenses.
+## Additional Learning Resource: Phishing
+
+Phishing is a common social engineering technique used to trick people into revealing sensitive information. The following CISA resource explains how to recognize and prevent phishing attacks.
+
+![[../assets/cisa-phishing-tip-sheet.pdf]]
