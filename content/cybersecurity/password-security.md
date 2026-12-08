@@ -1,27 +1,29 @@
 ---
 title: Password Security
+date: 2026-12-07
 ---
 # Password Security
 
-Password security is an important part of protecting personal information and online accounts. Weak or reused passwords make it easier for attackers to gain unauthorized access. Strong passwords help protect sensitive information, including financial details, personal messages, and work files.
+Password security protects personal information and online accounts from unauthorized access. Weak, reused, or exposed passwords make it easier for attackers to take over accounts and access financial details, private messages, school records, and work files.
 
-## Creating Strong Passwords
+## Creating strong passwords
 
-A strong password should be difficult to guess and unique to each account. Using a combination of words, numbers, and symbols can make passwords harder to crack.
+Use a unique password for every account. Long passwords or passphrases are generally more resistant to guessing than short, predictable ones. Avoid names, birthdays, common phrases, and predictable substitutions.
 
-Some good password practices include:
+A password manager can generate and store unique credentials so that a person does not need to memorize every password. Protect the password manager with a strong master password and multi-factor authentication where available.
 
-- Using long, unique passwords for every account.
-- Avoiding personal information such as birthdays or names.
-- Using a password manager to store login information.
-- Changing passwords if an account has been compromised.
+## Multi-factor authentication
 
-## Multi-Factor Authentication
+Multi-factor authentication (MFA) requires more than one kind of evidence to verify identity. Examples include something a user knows, something they possess, or a biometric characteristic. Authentication apps and hardware security keys can provide stronger protection than passwords alone.
 
-### An Extra Layer of Protection
+## Recognizing compromise
 
-Multi-factor authentication (MFA) requires users to verify their identity using more than just a password. This might include an authentication app, security key, or one-time code. Even if someone steals a password, MFA can make accessing the account more difficult.
+Unexpected login alerts, password-reset messages, unfamiliar account activity, or reports of a service breach may indicate that credentials have been exposed. Change affected passwords from a trusted device, revoke suspicious sessions, and enable MFA.
 
->A strong password is important, but adding another layer of authentication provides even better protection.
+## Related topics
 
-Password security connects to [[network-security]] by helping prevent unauthorized access to networks. It also relates to [[social-engineering]], since attackers often use deception to trick people into revealing their passwords.
+Password security connects to [[social-engineering]], since attackers often try to trick people into revealing credentials. It also supports [[network-security]] and [[incident-response]]. For broader practical advice, see [CISA Secure Our World](https://www.cisa.gov/secure-our-world).
+
+## Further reading
+
+[NIST Digital Identity Guidelines](https://pages.nist.gov/800-63-4/) and [CISA Secure Our World](https://www.cisa.gov/secure-our-world).
