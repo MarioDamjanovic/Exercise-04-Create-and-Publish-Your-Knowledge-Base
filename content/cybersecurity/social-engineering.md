@@ -27,3 +27,9 @@ Social engineering is closely connected to [[password-security]] and [[malware]]
 ## Further reading
 
 [CISA Secure Our World](https://www.cisa.gov/secure-our-world).
+
+## Additional learning resource: Phishing
+
+Phishing is a common social engineering technique. The following CISA resource explains how to recognize and prevent phishing attacks.
+
+[View the CISA phishing tip sheet](../assets/cisa-phishing-tip-sheet.pdf).
