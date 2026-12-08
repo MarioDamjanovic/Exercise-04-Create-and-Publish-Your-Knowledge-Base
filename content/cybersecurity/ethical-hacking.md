@@ -1,24 +1,32 @@
 ---
 title: Ethical Hacking
+date: 2026-12-07
 ---
 # Ethical Hacking
 
-Ethical hacking is when you test computer systems, applications, and networks to identify security weaknesses. Unlike malicious hackers, ethical hackers have permission from the system owner to perform security tests. Their goal is to help organizations fix vulnerabilities before other people can find them and exploit them.
+Ethical hacking is the authorized testing of computer systems, applications, and networks to identify security weaknesses. Unlike malicious hacking, ethical testing is performed with permission and follows an agreed scope. The purpose is to help the system owner fix vulnerabilities before they are exploited.
 
-## Types of Ethical Hacking
+## Types of ethical hacking
 
-Ethical hackers use different techniques depending on what they are asked to test.
+- **Network testing:** Identifying weaknesses in network devices, services, and configurations.
+- **Web application testing:** Evaluating websites and applications for issues such as broken access controls or unsafe input handling.
+- **Wireless testing:** Reviewing wireless configuration and authentication protections.
+- **Password and identity testing:** Assessing authentication controls within an approved test plan.
 
-- **Network testing:** Identifying weaknesses in connected devices and network systems.
-- **Web application testing:** Looking for weaknesses in websites and online applications.
-- **Password testing:** Checking whether authentication systems can be easily compromised.
+## The importance of permission
 
-## The Importance of Permission
+Ethical hackers must have explicit authorization and understand which systems may be tested, which techniques are permitted, and when testing must stop. Testing outside the approved scope can disrupt services, expose private information, and create legal consequences.
 
-### Responsible Security Testing
+A responsible engagement defines objectives, rules of engagement, communication contacts, data-handling requirements, and reporting expectations.
 
-Ethical hackers must follow rules and only test systems they are authorized to access. Testing without permission can cause damage and create legal consequences.
+## Reporting findings
 
->The main difference between ethical hacking and malicious hacking is authorization and intent.
+A useful report explains the affected system, the weakness, its potential impact, evidence gathered safely, and practical remediation steps. Findings should be prioritized by risk and verified after fixes are applied.
 
-Ethical hacking is closely connected to [[network-security]] because both focus on protecting computer networks. It also helps identify vulnerabilities that could allow [[malware]] infections or unauthorized access caused by weak [[password-security]].
+## Related topics
+
+Ethical hacking supports [[network-security]] by identifying weaknesses in network defenses. It also connects to [[threat-modeling]], [[malware]], and [[password-security]]. [[programming/secure-coding-principles|Secure Coding Principles]] explains how developers can prevent application vulnerabilities.
+
+## Further reading
+
+[NIST Technical Guide to Information Security Testing](https://csrc.nist.gov/pubs/sp/800/115/final) and [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/).
