@@ -1,31 +1,38 @@
 ---
 title: Network Security
+date: 2026-12-07
 ---
 # Network Security
 
-Network security is protecting computer networks, devices, and data from any form of attack. Network security is important since people rely on networks to communicate, store data, and gain access to various online facilities. Failure to protect these networks may leave attackers with the ability to steal the data or compromise the networks.
+Network security is the practice of protecting computer networks, connected devices, and data from unauthorized access, misuse, disruption, or modification. People and organizations depend on networks to communicate, store information, and access services, so a weakness can affect confidentiality, integrity, and availability.
 
-## Common Network Threats
+## Common network threats
 
-Some of the possible threats against computer networks include:
+- **Man-in-the-middle attacks:** An attacker positions themselves between communicating parties and may observe or alter traffic.
+- **Denial-of-service attacks:** An attacker overwhelms a service or network so legitimate users cannot access it.
+- **Unauthorized access:** Someone gains access to network resources without approval.
+- **Malware propagation:** Malicious software spreads between devices or uses network services to reach additional systems.
 
-- **Man-in-the-middle attacks:** Attacker interferes with the communication between two devices.
-- **Denial-of-service attacks:** Attacker overloads a network/server so that it becomes inaccessible.
-- **Unauthorized access:** Access to a network is obtained by an unauthorized person.
-## Network Protection Methods
+## Network protection methods
 
-### Firewalls and Encryption
+### Firewalls and encryption
 
-A firewall monitors and controls network activity, preventing communications that violate the existing security policies. Encryption provides secure communication by encoding data such that it becomes inaccessible without a cryptographic key.
+A firewall monitors network traffic and applies rules that allow or block communications. Rules should be based on the services and users that genuinely need access. Encryption protects information by making it unreadable to parties who do not possess the required keys.
 
->Other useful protections include secure Wi-Fi passwords, software updates, and network monitoring.
+Additional protections include secure Wi-Fi settings, strong administrator credentials, timely firmware updates, network segmentation, and monitoring. No single control is sufficient by itself.
 
-Network security works best when multiple protection methods are used together.
+## Defense in depth
 
-## Related Topics
+Network security works best when multiple safeguards reinforce one another. A firewall may restrict incoming connections, endpoint protection may detect malicious files, and multi-factor authentication may reduce the risk of stolen passwords.
 
-Network security connects to other areas of cybersecurity. [[malware]] explains how malicious software can spread between devices, while [[ethical-hacking]] covers how professionals identify network weaknesses. [[password-security]] and [[social-engineering]] also explain how users can prevent unauthorized access.
+## Related topics
 
-## Network Security Diagram
+Network security connects to [[malware]], [[ethical-hacking]], [[password-security]], and [[social-engineering]]. [[networking/networking-fundamentals|Networking Fundamentals]] explains the protocols and devices these controls protect, while [[threat-modeling]] helps identify which protections are needed.
+
+## Further reading
+
+[CISA Secure Our World](https://www.cisa.gov/secure-our-world) and [NIST firewall guidance](https://csrc.nist.gov/pubs/sp/800/41/r1/final).
+
+## Network security diagram
 
 ![Diagram of a computer network protected by a firewall.](network-security-diagram.png)
