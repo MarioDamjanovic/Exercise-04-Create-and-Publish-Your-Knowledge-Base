@@ -35,4 +35,4 @@ Network security connects to [[malware]], [[ethical-hacking]], [[password-securi
 
 ## Network security diagram
 
-![Diagram of a computer network protected by a firewall.](network-security-diagram.png)
+![Diagram of a computer network protected by a firewall.](../assets/network-security-diagram.png)
