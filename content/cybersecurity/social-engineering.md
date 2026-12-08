@@ -1,30 +1,29 @@
 ---
 title: Social Engineering
+date: 2026-12-07
 ---
 # Social Engineering
 
-Social engineering is a type of cyberattack that manipulates people into revealing sensitive information or performing actions that compromise security. Instead of attacking computer systems directly, criminals take advantage of human trust, fear, or curiosity. These attacks can target individuals, businesses, and government organizations.
+Social engineering is a type of attack that manipulates people into revealing sensitive information or performing actions that weaken security. Rather than relying only on technical vulnerabilities, attackers exploit trust, urgency, fear, curiosity, or a desire to help.
 
-## Common Social Engineering Attacks
+## Common social engineering attacks
 
-Some common examples include:
+- **Phishing:** Fake emails, messages, or websites designed to steal information or deliver malware.
+- **Pretexting:** A fabricated story used to persuade someone to share information.
+- **Baiting:** An appealing offer or item used to encourage an unsafe action.
+- **Impersonation:** Pretending to be a trusted person, company, or authority.
+- **Business email compromise:** Fraudulent messages that imitate business contacts to influence payments or disclose information.
 
-- **Phishing:** Fake emails or messages designed to steal personal information.
-- **Pretexting:** Creating a believable story to convince someone to share information.
-- **Baiting:** Offering something appealing, such as a free download, to trick someone into clicking a harmful link.
-- **Impersonation:** Pretending to be a trusted person or organization to gain access.
+## Recognizing and preventing attacks
 
-## How to Recognize and Prevent Attacks
+Be cautious with unexpected requests, especially those involving passwords, payment, personal information, or urgent action. Check the sender and destination of links, but remember that display names and familiar logos can be copied. Verify unusual requests through a separate, known contact method.
 
-### Staying Safe Online
+Organizations can reduce risk through awareness training, MFA, clear payment-verification procedures, and easy reporting channels. Technical email protections help, but they do not eliminate every form of deception.
 
-People can protect themselves by checking suspicious messages, avoiding unknown links, and verifying requests before sharing personal information. Organizations also use security awareness training to teach employees how to recognize potential threats.
+## Related topics
 
->Being cautious with unexpected messages can prevent many social engineering attacks.
+Social engineering is closely connected to [[password-security]] and [[malware]]. A phishing message may attempt to steal credentials or deliver an infected attachment. [[incident-response]] explains what to do after a suspected compromise, and [[threat-modeling]] helps teams account for human-centered risks.
 
-Social engineering connects to [[password-security]] because attackers often try to steal login credentials. It also relates to [[malware]], since phishing messages can contain infected attachments or harmful links. Understanding [[ethical-hacking]] helps security professionals identify weaknesses in an organization's defenses.
-## Additional Learning Resource: Phishing
+## Further reading
 
-Phishing is a common social engineering technique used to trick people into revealing sensitive information. The following CISA resource explains how to recognize and prevent phishing attacks.
-
-![[../assets/cisa-phishing-tip-sheet.pdf]]
+[CISA Secure Our World](https://www.cisa.gov/secure-our-world).
